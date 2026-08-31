@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>For My Favourite Person </title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- =========================
+         1. PIN SCREEN
+    ========================== -->
+
+    <section id="pin-screen" class="screen active">
+
+        <div class="content">
+
+            <h1>Happy Birthday to My Favourite Person </h1>
+
+            <p class="subtitle">
+                Enter a PIN to unlock 
+            </p>
+
+            <div class="hint">
+                <strong>Hint:</strong><br>
+                My favourite person’s date of birth 
+            </div>
+
+            <label for="pin">Enter a PIN</label>
+
+            <input
+                type="password"
+                id="pin"
+                maxlength="6"
+                inputmode="numeric"
+                placeholder="••••••"
+            >
+
+            <button onclick="unlockWebsite()">
+                Unlock 
+            </button>
+
+            <p id="error-message"></p>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         2. DAD REVEAL
+    ========================== -->
+
+    <section id="reveal-screen" class="screen">
+
+        <div class="content">
+
+            <h2>You got it right! </h2>
+
+            <p>
+                Today is all about this wonderful person below…
+            </p>
+
+            <div class="dad-photos">
+
+                <img src="image 1.jpeg" alt="Dad">
+
+                <img src="image 2.jpeg" alt="Dad">
+
+            </div>
+
+            <button onclick="showProof()">
+                Continue →
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         3. PROOF
+    ========================== -->
+
+    <section id="proof-screen" class="screen">
+
+        <div class="content">
+
+            <h2>A little proof of why I love you </h2>
+
+            <p>
+                You always have my back.
+            </p>
+
+            <div class="proof-photos">
+
+                <img src="proof 1.jpeg" alt="A memory with Dad">
+
+                <img src="proof 2.jpeg" alt="A memory with Dad">
+
+            </div>
+
+            <button onclick="showSong()">
+                Continue →
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+     4. SONG
+========================= -->
+
+<section id="song-screen" class="screen">
+
+    <div class="content">
+
+        <h2>I’ll leave you with this song…</h2>
+
+        <p class="song-intro">
+            A little blessing for you.
+        </p>
+
+        <div class="song-card">
+
+            <h3>The Blessing</h3>
+
+            <p>Elevation Worship</p>
+
+            <a
+                href="https://music.apple.com/za/album/the-blessing-live/1502315705?i=1502316160"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="song-button"
+                onclick="playSong(); return false;"
+            >
+                Play the song →
+            </a>
+
+        </div>
+
+        <button onclick="showMessageIntro()">
+            Continue →
+        </button>
+
+    </div>
+
+</section>
+
+
+    <!-- =========================
+         5. MESSAGE INTRODUCTION
+    ========================== -->
+
+    <section id="message-intro" class="screen">
+
+        <div class="content">
+
+            <h2>
+                Click to my birthday message to you 
+            </h2>
+
+            <button onclick="showMessage()">
+                Read My Message →
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         6. ONE AND ONLY MESSAGE
+    ========================== -->
+
+    <section id="message-screen" class="screen">
+
+        <div class="content letter">
+
+            <h2>
+                From My Mouth to God’s Ears 
+            </h2>
+
+            <p>
+                May the good Lord continue to bless you abundantly, Daddy. May He keep His hand upon your life, protect you wherever you go and grant you many more years filled with good health, peace, happiness and strength. May He continue to guide your steps, favour you in everything you do and open doors that no man can shut. May He bless the work of your hands and give you the desires of your heart. May His grace continue to carry you, and may His presence never leave you. Above all, may He continue to keep you alive and well for me.
+            </p>
+
+            <p>
+                When they ask me, "Who do you run to when you need something? When you get overwhelmed? Need reassurance? Feel supported and loved?" the good news is, they get the answer before I can even respond, because you always make sure that they see it and therefore they know it's you whom I run to.
+            </p>
+
+            <p>
+                The past two years have been so difficult for me, but you went through it with me. You've always had my back, and I'm super grateful that God has blessed me with you.
+            </p>
+
+            <p>
+                Happy birthday, my daddy. You are truly a blessing to me, won't lie. I may not say this often, but I really love you so much. You mean so much to me, and I wouldn't even imagine doing this life thing without you.
+            </p>
+
+            <p>
+                Thank you for always being there. Thank you for being my safe place, my supporter, and the person I know I can always run to.
+            </p>
+
+            <div class="closing">
+
+                <p>With love,</p>
+
+                <h3>Your Angel </h3>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <script src="scripts.js"></script>
+
+</body>
+
+</html>
